@@ -1,13 +1,13 @@
--[Fattura Elettronica](https://github.com/open-gate/fattura-elettronica/wiki/Creazione)<br>
---[Header](https://github.com/open-gate/fattura-elettronica/wiki/Header)<br>
----[Dati Trasmissione](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Trasmissione)<br>
----[Cedente Prestatore](https://github.com/open-gate/fattura-elettronica/wiki/Cedente-Prestatore)<br>
----[Rappresentante Fiscale](https://github.com/open-gate/fattura-elettronica/wiki/Rappresentante-Fiscale)<br>
----[Cessionario Committente](https://github.com/open-gate/fattura-elettronica/wiki/Cessionario-Committente)<br>
----[Terzo Intermediario O Soggetto Emittente](https://github.com/open-gate/fattura-elettronica/wiki/Terzo-Intermediario-O-Soggetto-Emittente)<br>
---[Body](https://github.com/open-gate/fattura-elettronica/wiki/Body)<br>
----[Dati Generali](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Generali)<br>
----[Dati Beni Servizi](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Beni-Servizi)<br>
----[Dati Veicoli](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Veicoli)<br>
----[Dati Pagamento](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Pagamento)<br>
----[Allegati](https://github.com/open-gate/fattura-elettronica/wiki/Allegati)<br>
+[Fattura Elettronica](https://github.com/open-gate/fattura-elettronica/wiki/Creazione)<br>
+-[Header](https://github.com/open-gate/fattura-elettronica/wiki/Header)<br>
+--[Dati Trasmissione](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Trasmissione)<br>
+--[Cedente Prestatore](https://github.com/open-gate/fattura-elettronica/wiki/Cedente-Prestatore)<br>
+--[Rappresentante Fiscale](https://github.com/open-gate/fattura-elettronica/wiki/Rappresentante-Fiscale)<br>
+--[Cessionario Committente](https://github.com/open-gate/fattura-elettronica/wiki/Cessionario-Committente)<br>
+--[Terzo Intermediario O Soggetto Emittente](https://github.com/open-gate/fattura-elettronica/wiki/Terzo-Intermediario-O-Soggetto-Emittente)<br>
+-[Body](https://github.com/open-gate/fattura-elettronica/wiki/Body)<br>
+--[Dati Generali](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Generali)<br>
+--[Dati Beni Servizi](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Beni-Servizi)<br>
+--[Dati Veicoli](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Veicoli)<br>
+--[Dati Pagamento](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Pagamento)<br>
+--[Allegati](https://github.com/open-gate/fattura-elettronica/wiki/Allegati)<br>
