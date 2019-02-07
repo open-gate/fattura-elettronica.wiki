@@ -1,4 +1,4 @@
-<table width="100%"><tr>
+<table><tr>
 <th><a href="https://www.opengate.biz/">www.opengate.biz</a></th>
 <th>Mail: info@opengate.biz</th>
 <th>Tel: +39 02 8719 8839</th>
