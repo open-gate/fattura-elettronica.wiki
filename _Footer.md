@@ -3,7 +3,6 @@
 <th>Mail: info@opengate.biz</th>
 <th>Tel: +39 02 8719 8839</th>
 </tr></table>
-
 <table><tr>
 <th><a href="https://www.opengate.biz/wp-content/themes/Avada/images/google.png">
 <img src="https://www.opengate.biz/wp-content/themes/Avada/images/google.png" alt="g+"></a></th>
