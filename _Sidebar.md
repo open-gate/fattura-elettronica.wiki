@@ -13,3 +13,11 @@
 --[Dati Veicoli](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Veicoli)<br>
 --[Dati Pagamento](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Pagamento)<br>
 --[Allegati](https://github.com/open-gate/fattura-elettronica/wiki/Allegati)<br>
+
+Pagine utili:
+<br>
+[Mappatura](http://www.fatturapa.gov.it/export/fatturazione/sdi/fatturapa/v1.1/Formato_FatturaPA_tabellare_V1.1.xls)
+<br>
+[Specifiche Tecniche](https://www.fatturapa.gov.it/export/fatturazione/sdi/Specifiche_tecniche_del_formato_FatturaPA_v1.2.1.pdf)
+<br>
+[Elenco Controlli Extra xsd](https://www.fatturapa.gov.it/export/fatturazione/sdi/Elenco_Controlli_V1.5.pdf)
