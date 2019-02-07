@@ -1,14 +1,14 @@
 * ## ID Trasmittente
 Blocco singolo obbligatorio (1,1):<br>
-`IdFiscaleType idTrasmittente = new IdFiscaleType();`<br><br>
+`IdFiscaleType idTrasmittente = new IdFiscaleType();`<br>
 ### ID Paese:<br>
 Sigla della nazione espressa secondo lo [standard ISO 3166-1 alpha-2 code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
 .<br>
-`idTrasmittente.setIdPaese("IT");`<br><br>
+`idTrasmittente.setIdPaese("IT");`<br>
 
 ### ID Codice:<br>
 Codice identificativo fiscale:<br>
-`idTrasmittente.setIdCodice("01234567890");`<br><br>
+`idTrasmittente.setIdCodice("01234567890");`<br>
 
 ### Chiusura ID Trasmittente:<br>
 `datiTrasmissione.setIdTrasmittente(idTrasmittente);`<br>
@@ -16,7 +16,7 @@ Codice identificativo fiscale:<br>
 * ## Progressivo Invio<br>
 Formato alfanumerico, lunghezza massima di 10 caratteri.<br>
 Numerazione attribuita dal soggetto che trasmette, secondo sue proprie regole.<br>
-`datiTrasmissione.setProgressivoInvio("000");`
+`datiTrasmissione.setProgressivoInvio("000");`<br>
 
 * ## Formato Trasmissione<br>
 "Codice identificativo del tipo di trasmissione che si sta effettuando e del relativo formato"<br>
@@ -34,7 +34,7 @@ Valori possibili:<br>
 qualora il destinatario non abbia accreditato un canale presso Sdi e riceva via PEC le fatture, l'elemento deve essere valorizzato con tutti zeri ('0000000')."<br>
 `datiTrasmissione.setCodiceDestinatario("0000000");`<br>
 * ## Contatti Trasmittente<br>
-`ContattiTrasmittenteType contattiTrasmittente = new ContattiTrasmittenteType();`
+`ContattiTrasmittenteType contattiTrasmittente = new ContattiTrasmittenteType();`<br>
 
 ### Telefono:<br>
 `contattiTrasmittente.setTelefono("0001112233");`<br>
