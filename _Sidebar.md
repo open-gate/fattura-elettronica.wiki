@@ -13,6 +13,7 @@ Creare una fattura elettronica:<br>
 ---[Dati Generali Documento](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Generali-Documento)<br>
 ---[Dati Trasporto](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Trasporto)<br>
 --[Dati Beni Servizi](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Beni-Servizi)<br>
+---[Dettaglio Linee](https://github.com/open-gate/fattura-elettronica/wiki/Dettaglio-Linee)<br>
 --[Dati Veicoli](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Veicoli)<br>
 --[Dati Pagamento](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Pagamento)<br>
 --[Allegati](https://github.com/open-gate/fattura-elettronica/wiki/Allegati)<br>
