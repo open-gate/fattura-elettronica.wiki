@@ -66,7 +66,7 @@ String, 1-8<br>
 `sedeCessionario.setNumeroCivico("12");`<br>
 ## CAP<br>
 Codice Avviamento Postale<br>
-String, 1-60<br>
+String, 1-5<br>
 `sedeCessionario.setCAP("12345");`<br>
 ## Comune<br>
 Comune relativo alla sede<br>
@@ -96,7 +96,7 @@ String, 1-8<br>
 `stabileOrganizzazione.setNumeroCivico("12");`<br>
 ## CAP<br>
 Codice Avviamento Postale<br>
-String, 1-60<br>
+String, 1-5<br>
 `stabileOrganizzazione.setCAP("12345");`<br>
 ## Comune<br>
 Comune relativo alla stabile organizzazione in Italia<br>
