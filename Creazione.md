@@ -4,10 +4,10 @@ Crea un nuovo oggetto Fattura Elettronica:<br>
 
 ## Formato Trasmissione:<br>
 Codice identificativo del tipo di trasmissione che si sta effettuando e del relativo formato<br>
-`fatturaElettronica.setVersione(FormatoTrasmissioneType.FPR_12);`<br><br>
-Valori possibili:<br>
-* FPA12 Formato di Trasmissione fattura verso PA
-* FPR12 Formato di Trasmissione fattura verso privati
+* FormatoTrasmissioneType.FPA_12 - Formato di Trasmissione fattura verso PA
+* FormatoTrasmissioneType.FPR_12 - Formato di Trasmissione fattura verso privati
+
+`fatturaElettronica.setVersione(FormatoTrasmissioneType.FPR_12);`<br>
 
 ## Header:<br>
 (1,1)<br>
