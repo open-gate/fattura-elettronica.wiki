@@ -7,36 +7,45 @@ Vedi [Dati Anagrafici Vettore](https://github.com/open-gate/fattura-elettronica/
 ## Mezzo di Trasporto
 Mezzo utilizzato per il trasporto<br>
 String, 1-80<br>
+`datiTrasporto.setMezzoTrasporto("Mezzo di Trasporto");`
 ## Causale Trasporto
 Causale del trasporto<br>
 String, 1-100<br>
+`datiTrasporto.setCausaleTrasporto("Vendita");`
 ## Numero Colli
 Numero dei colli trasportati<br>
 Integer, 1-4<br>
+`datiTrasporto.setNumeroColli(3);`
 ## Descrizione
 Descrizione relativa ai colli trasportati<br>
 String, 1-100<br>
+`datiTrasporto.setDescrizione("a");`
 ## Unità di Misura Peso
 Unità di misura riferita al peso della merce<br>
 String, 1-10<br>
+datiTrasporto.setUnitaMisuraPeso("kg");
 ## Peso Lordo
 Peso lordo della merce<br>
 BigDecimal, 4-7<br>
+`datiTrasporto.setPesoLordo(new BigDecimal(100.00).setScale(2));`
 ## Peso Netto
 Peso netto della merce<br>
 BigDecimal, 4-7<br>
+`datiTrasporto.setPesoNetto(new BigDecimal(100.00).setScale(2));`
 ## Data Ora Ritiro
 Data e ora del ritiro della merce<br>
 [Formato Date](https://github.com/open-gate/fattura-elettronica/wiki/Date) <br>
+`datiTrasporto.setDataOraRitiro(FEUtils.dateToXmlGregCal(date));`
 ## Data Inizio Trasporto
 Data di inizio del trasporto<br>
 [Formato Date](https://github.com/open-gate/fattura-elettronica/wiki/Date) <br>
 ## Tipo Resa
 Codifica del termine di resa espresso secondo lo standard ICC-Camera di Commercio Internazionale (Incoterms)<br>
-* a
-* b
+String, 3<br>
+`datiTrasporto.setTipoResa(EXW);`
 ## Indirizzo Resa
 (0,1) Dati dell'indirizzo di resa<br>
+`IndirizzoType indirizzoResa = new IndirizzoType();`
 ### Indirizzo
 Indirizzo di resa<br>
 String, 1-60<br>
@@ -55,6 +64,9 @@ String, 2<br>
 ### Nazione
 Sigla della nazione espressa secondo lo [standard ISO 3166-1 alpha-2 code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) <br>
 String, 2<br>
+### Chiusura Indirizzo Resa
+`datiTrasporto.setIndirizzoResa(indirizzoResa);`
 ## Data Ora Consegna
 Data e ora della consegna della merce<br>
 [Formato Date](https://github.com/open-gate/fattura-elettronica/wiki/Date) <br>
+`datiTrasporto.setDataOraConsegna(FEUtils.dateToXmlGregCal(date));`
