@@ -23,7 +23,7 @@ Identificativo della singola voce all'interno del documento<br>
 Codice della commessa o della convenzione<br>
 `datiOrdineAcquisto.setCodiceCommessaConvenzione("123");`
 ### Codice CUP
-Rappresenta il codice gestito dal CIPE che caratterizza ogni progetto di investimento pubblico (Codice Unitario Progetto)
+Rappresenta il codice gestito dal CIPE che caratterizza ogni progetto di investimento pubblico (Codice Unitario Progetto)<br>
 `datiOrdineAcquisto.setCodiceCUP("1234");`
 ### Codice CIG
 Rappresenta il Codice Identificativo della Gara<br>
@@ -50,7 +50,7 @@ Identificativo della singola voce all'interno del documento<br>
 Codice della commessa o della convenzione<br>
 `datiContratto.setCodiceCommessaConvenzione("123");`
 ### Codice CUP
-Rappresenta il codice gestito dal CIPE che caratterizza ogni progetto di investimento pubblico (Codice Unitario Progetto)
+Rappresenta il codice gestito dal CIPE che caratterizza ogni progetto di investimento pubblico (Codice Unitario Progetto)<br>
 `datiContratto.setCodiceCUP("1234");`
 ### Codice CIG
 Rappresenta il Codice Identificativo della Gara<br>
@@ -77,7 +77,7 @@ Identificativo della singola voce all'interno del documento<br>
 Codice della commessa o della convenzione<br>
 `datiConvenzione.setCodiceCommessaConvenzione("123");`
 ### Codice CUP
-Rappresenta il codice gestito dal CIPE che caratterizza ogni progetto di investimento pubblico (Codice Unitario Progetto)
+Rappresenta il codice gestito dal CIPE che caratterizza ogni progetto di investimento pubblico (Codice Unitario Progetto)<br>
 `datiConvenzione.setCodiceCUP("1234");`
 ### Codice CIG
 Rappresenta il Codice Identificativo della Gara<br>
@@ -104,7 +104,7 @@ Identificativo della singola voce all'interno del documento<br>
 Codice della commessa o della convenzione<br>
 `datiRicezione.setCodiceCommessaConvenzione("123");`
 ### Codice CUP
-Rappresenta il codice gestito dal CIPE che caratterizza ogni progetto di investimento pubblico (Codice Unitario Progetto)
+Rappresenta il codice gestito dal CIPE che caratterizza ogni progetto di investimento pubblico (Codice Unitario Progetto)<br>
 `datiRicezione.setCodiceCUP("1234");`
 ### Codice CIG
 Rappresenta il Codice Identificativo della Gara<br>
@@ -131,7 +131,7 @@ Identificativo della singola voce all'interno del documento<br>
 Codice della commessa o della convenzione<br>
 `datiFattureCollegate.setCodiceCommessaConvenzione("123");`
 ### Codice CUP
-Rappresenta il codice gestito dal CIPE che caratterizza ogni progetto di investimento pubblico (Codice Unitario Progetto)
+Rappresenta il codice gestito dal CIPE che caratterizza ogni progetto di investimento pubblico (Codice Unitario Progetto)<br>
 `datiFattureCollegate.setCodiceCUP("1234");`
 ### Codice CIG
 Rappresenta il Codice Identificativo della Gara<br>
