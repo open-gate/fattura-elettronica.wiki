@@ -61,7 +61,7 @@ Indirizzo della sede<br>
 String, 1-60<br>
 `sedeCessionario.setIndirizzo("Via a");`<br>
 ## Numero Civico<br>
-Numero civico riferito all'indirizzo (non indicare se già presente nell'elemento indirizzo)
+Numero civico riferito all'indirizzo (non indicare se già presente nell'elemento indirizzo)<br>
 String, 1-8<br>
 `sedeCessionario.setNumeroCivico("12");`<br>
 ## CAP<br>
@@ -91,7 +91,7 @@ Indirizzo della stabile organizzazione in Italia<br>
 String, 1-60<br>
 `stabileOrganizzazione.setIndirizzo("Via a");`<br>
 ## Numero Civico<br>
-Numero civico riferito all'indirizzo (non indicare se già presente nell'elemento indirizzo)
+Numero civico riferito all'indirizzo (non indicare se già presente nell'elemento indirizzo)<br>
 String, 1-8<br>
 `stabileOrganizzazione.setNumeroCivico("12");`<br>
 ## CAP<br>
