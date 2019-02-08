@@ -19,6 +19,7 @@ Creare una fattura elettronica:<br>
 --[Allegati](https://github.com/open-gate/fattura-elettronica/wiki/Allegati)<br>
 
 Dettagli:<br>
+[Standard ID Paese](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)<br>
 [Formato Date](https://github.com/open-gate/fattura-elettronica/wiki/Date)<br>
 
 Pagine utili:<br>
