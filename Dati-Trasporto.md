@@ -1,7 +1,7 @@
 ## Dati Anagrafici Vettore
-``<br>
+<br>
 Vedi [Dati Anagrafici Vettore](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Anagrafici-Vettore) <br>
-``
+
 ## Mezzo di Trasporto
 ## Causale Trasporto
 ## Numero Colli
