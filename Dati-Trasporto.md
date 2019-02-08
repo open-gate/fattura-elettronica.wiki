@@ -1,5 +1,4 @@
 ## Dati Anagrafici Vettore
-<br>
 Vedi [Dati Anagrafici Vettore](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Anagrafici-Vettore) <br>
 
 ## Mezzo di Trasporto
