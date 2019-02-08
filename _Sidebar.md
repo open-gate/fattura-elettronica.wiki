@@ -1,7 +1,7 @@
 [Home](https://github.com/open-gate/fattura-elettronica/wiki)
 
 Creare una fattura elettronica:<br>
-[Fattura Elettronica](https://github.com/open-gate/fattura-elettronica/wiki/Creazione)<br>
+[Fattura Elettronica](https://github.com/open-gate/fattura-elettronica/wiki/Fattura-Elettronica)<br>
 -[Header](https://github.com/open-gate/fattura-elettronica/wiki/Header)<br>
 --[Dati Trasmissione](https://github.com/open-gate/fattura-elettronica/wiki/Dati-Trasmissione)<br>
 --[Cedente Prestatore](https://github.com/open-gate/fattura-elettronica/wiki/Cedente-Prestatore)<br>
