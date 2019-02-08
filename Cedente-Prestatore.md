@@ -110,7 +110,7 @@ Indirizzo della sede<br>
 String, 1-60<br>
 `sedeCedente.setIndirizzo("Via a");`<br>
 ## Numero Civico<br>
-Numero civico riferito all'indirizzo (non indicare se già presente nell'elemento indirizzo)
+Numero civico riferito all'indirizzo (non indicare se già presente nell'elemento indirizzo)<br>
 String, 1-8<br>
 `sedeCedente.setNumeroCivico("12");`<br>
 ## CAP<br>
