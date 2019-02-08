@@ -16,4 +16,4 @@ Descrizione del documento<br>
 
 ## Attachment
 Contiene il documento allegato alla fattura<br>
-`allegato.setAttachment(Files.readAllBytes(file.toPath()););`<br>
+`allegato.setAttachment(Files.readAllBytes(file.toPath()));`<br>
