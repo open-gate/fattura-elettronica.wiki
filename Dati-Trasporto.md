@@ -76,4 +76,4 @@ String, 2<br>
 ## Data Ora Consegna
 Data e ora della consegna della merce<br>
 [Formato Date](https://github.com/open-gate/fattura-elettronica/wiki/Date) <br>
-`datiTrasporto.setDataOraConsegna(FEUtils.dateToXmlGregCal(date));`
+`datiTrasporto.setDataOraConsegna(FEUtils.dateToXmlGregCalTime(date));`
