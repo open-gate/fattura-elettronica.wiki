@@ -39,6 +39,7 @@ Data e ora del ritiro della merce<br>
 ## Data Inizio Trasporto
 Data di inizio del trasporto<br>
 [Formato Date](https://github.com/open-gate/fattura-elettronica/wiki/Date) <br>
+`datiTrasporto.setDataInizioTrasporto(FEUtils.dateToXmlGregCal(date));`
 ## Tipo Resa
 Codifica del termine di resa espresso secondo lo standard ICC-Camera di Commercio Internazionale (Incoterms)<br>
 String, 3<br>
@@ -49,21 +50,27 @@ String, 3<br>
 ### Indirizzo
 Indirizzo di resa<br>
 String, 1-60<br>
+`indirizzoResa.setIndirizzo("Via a");`
 ### Numero Civico
 Numero civico riferito all'indirizzo di resa (non indicare se già presente nell'elemento informativo Indirizzo)<br>
 String, 1-8<br>
+`indirizzoResa.setNumeroCivico("12");`
 ### CAP
 Codice Avviamento Postale<br>
 String, 5<br>
+`indirizzoResa.setCAP("12345");`
 ### Comune
 Comune ove ha sede l'indirizzo di resa<br>
 String, 1-60<br>
+`indirizzoResa.setComune("Comune");`
 ### Provincia
 Sigla della provincia di appartenenza del comune<br>
 String, 2<br>
+`indirizzoResa.setProvincia("MI");`
 ### Nazione
 Sigla della nazione espressa secondo lo [standard ISO 3166-1 alpha-2 code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) <br>
 String, 2<br>
+`indirizzoResa.setNazione("IT");`
 ### Chiusura Indirizzo Resa
 `datiTrasporto.setIndirizzoResa(indirizzoResa);`
 ## Data Ora Consegna
