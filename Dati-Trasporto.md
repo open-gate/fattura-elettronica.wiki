@@ -35,7 +35,7 @@ BigDecimal, 4-7<br>
 ## Data Ora Ritiro
 Data e ora del ritiro della merce<br>
 [Formato Date](https://github.com/open-gate/fattura-elettronica/wiki/Date) <br>
-`datiTrasporto.setDataOraRitiro(FEUtils.dateToXmlGregCal(date));`
+`datiTrasporto.setDataOraRitiro(FEUtils.dateToXmlGregCalTime(date));`
 ## Data Inizio Trasporto
 Data di inizio del trasporto<br>
 [Formato Date](https://github.com/open-gate/fattura-elettronica/wiki/Date) <br>
