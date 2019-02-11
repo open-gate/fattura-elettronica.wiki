@@ -3,7 +3,7 @@
 `DatiAnagraficiCessionarioType datiAnagraficiCessionario = new DatiAnagraficiCessionarioType();`<br>
 
 ## ID Fiscale Cessionario<br>
-(1,1) Numero di identificazione fiscale ai fini IVA<br>
+(0,1) Numero di identificazione fiscale ai fini IVA<br>
 `IdFiscaleType idFiscaleCessionario = new IdFiscaleType();`<br>
 ### ID Paese<br>
 Sigla della nazione espressa secondo lo [standard ISO 3166-1 alpha-2 code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) <br>
